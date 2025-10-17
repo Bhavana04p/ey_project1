@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EY Project
 
 This repository contains instructions to access the EY project code.
@@ -19,3 +20,6 @@ The full project is too large for GitHub, so please download the zip file from G
    ```bash
    python example.py
    ```
+=======
+# ey_project1
+>>>>>>> d54bb79972087cb82c55d84bed7c2bdf86d43af6
